@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">قرد</string>
+    <string name="title_activity_main">قرد</string>
+    <string name="package_name">com.qerd.game</string>
+    <string name="custom_url_scheme">com.qerd.game</string>
+</resources>
